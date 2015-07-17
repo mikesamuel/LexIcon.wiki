@@ -88,9 +88,13 @@ Between the language parser and the backend are several passes that preserve ove
 2. A *fixed point* is computed for each re-entrant function so that we can ensure termination.
     In almost all cases, this means that a recursive call reports failure to its caller if it doesn't advance an input cursor.
 3. A *snapshot and recover* pass which inserts snapshot instructions
+
         let end_of_buffer = end_of(buffer)
+
     and recover instructions
+
         truncate(buffer, end_of_buffer)
+
     around blocks that can modify an input and fail to reset state on failure.
     This allows the programmer to code for the happy case, while maintaining invariants.
 
