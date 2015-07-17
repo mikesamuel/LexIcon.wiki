@@ -21,7 +21,7 @@ There are many *message languages* used to author network messages (HTML, JavaSc
 
 There are many languages used to author network applications (C++, Java, PHP, JavaScript, Go, Rust) and the number is increasing.
 
-There is a limited supply of experienced engineers to write hardened parsers and tools for (N * A) message language, application language pairs.
+There is a limited supply of experienced engineers to write hardened parsers and tools for (n<sub>M</sub> * n<sub>A</sub>) message language, application language pairs.
 
 Many *security vulnerabilities* result because high-quality hardened tools are not available.
 Other applications suck because authors choose not to implement features that could be implemented were such tools available.
@@ -29,7 +29,7 @@ Other applications suck because authors choose not to implement features that co
 
 ## Goal
 
-Allow N message language grammar maintainers and A application language backend maintainers to provide hardened high-quality tools with a consistent interface so that the internet is more secure and sucks less.
+Allow n<sub>M</sub> message language grammar maintainers plus n<sub>A</sub> application language backend maintainers to provide hardened high-quality tools with a consistent interface so that the internet is more secure and sucks less.
 
 This project will be a success if best practices for application authors is to use [contextually escaped template language](https://developers.google.com/closure/templates/docs/security#autoescaping) provided by this language and maintained by a small group of people tracking the HTML5, EcmaScript, and similar standards.
 
